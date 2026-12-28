@@ -5,6 +5,7 @@
 !.github/workflows/ci.yml
 !CMakeLists.txt
 !examples/options.cxx
+!examples/hashmap.cxx
 !readme.md
 !lib/
 !lib/h.h

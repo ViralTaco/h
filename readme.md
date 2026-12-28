@@ -3,9 +3,8 @@
       <h1 class="d-flex flex-wrap flex-items-center break-word f3 text-normal">
         <span itemprop="name" class="ml-2 flex-self-stretch">h</span>
         <span class="mr-2 flex-self-stretch">
-          <a class="flex-shrink-0 d-none d-md-inline"
-             href="https://travis-ci.com/ViralTaco/h">
-            <img src="https://travis-ci.com/ViralTaco/h.svg?branch=master">
+          <a href="https://app.codacy.com/gh/ViralTaco/h/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade">
+            <img src="https://app.codacy.com/project/badge/Grade/0594f59660b34675b4338603b648c754"/>
           </a>
         </span>  
       </h1>
